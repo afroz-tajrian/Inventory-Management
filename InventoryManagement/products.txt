@@ -1,0 +1,5 @@
+P101,Mouse,500,50
+P102,Keyboard,1200,30
+P103,Monitor,15000,10
+P104,USB Cable,200,100
+P105,Speaker,2500,20
